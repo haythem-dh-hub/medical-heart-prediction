@@ -1,5 +1,5 @@
 # MediSpark AI: Massive Medical Data Analysis & CVD Prediction
-
+[![Architecture diagram of haythem-dh-hub/medical-heart-prediction](https://gitdiagram.com/haythem-dh-hub/medical-heart-prediction/diagram.png)](https://gitdiagram.com/haythem-dh-hub/medical-heart-prediction?utm_source=readme&utm_medium=picture)
 [![Python 3.12+](https://img.shields.io/badge/python-3.12+-blue.svg)](https://www.python.org/downloads/)
 [![Apache Spark](https://img.shields.io/badge/Apache%20Spark-3.5.3-orange.svg)](https://spark.apache.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.18.0-red.svg)](https://www.tensorflow.org/)
